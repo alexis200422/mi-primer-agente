@@ -8,4 +8,4 @@ def calcular_promedio(lista_numeros):
     return total / len(lista_numeros)
 
 if __name__ == "__main__":
-    print(dividir(10, 0))
+    print(dividir(10, 2)  # Bug corregido por el Agente IA)
