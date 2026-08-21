@@ -1,4 +1,6 @@
 def dividir(a, b):
+    if b == 0:
+        raise ValueError("El divisor no puede ser cero")
     return a / b
 
 def calcular_promedio(lista_numeros):
@@ -8,4 +10,7 @@ def calcular_promedio(lista_numeros):
     return total / len(lista_numeros)
 
 if __name__ == "__main__":
-    print(dividir(10, 0))
+    try:
+        print(dividir(10, 0))
+    except ValueError as e:
+        print(f"Error: {e}")
