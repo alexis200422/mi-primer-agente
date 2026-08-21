@@ -1,0 +1,6 @@
+.env
+estado_cuotas.json
+cola_reintentos.json
+bounties_resueltos.json
+__pycache__/
+*.pyc
